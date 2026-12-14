@@ -8,7 +8,7 @@ Rubric notes: the excuse escalates in one breath — a stranger,
 the exact haircut, six blocks of commitment, and a time-travel
 motive delivered like a weather report. No explanation follows,
 because deadpan is the joke. Revision kept the winner text
-unchanged.
+unchanged; single line, no trailing explanation added.
 """
 
 import os
